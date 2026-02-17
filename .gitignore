@@ -1,0 +1,11 @@
+.env
+.plan.md
+private.toml
+__pycache__/
+schemabench/data/
+schemabench/results/llama3_2_3b_srl_schema_4096.jsonl.backup
+train/data/
+train/results/
+train/sft/trl_mix_qwen.py
+venv/
+wandb/
